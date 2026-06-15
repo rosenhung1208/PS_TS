@@ -18,5 +18,15 @@ npx playwright show-report
 /Tạo local repository 
 git init 
 /sau khi tạo xong thì push tất cả thông tin lên 
-git add.
+git add .
 
+/comit tất cả lên git
+git commit -m "bai 1 pw_ts"
+
+// tạo branch main
+git branch -M main
+
+// tạo git remote 
+ git remote add origin https://github.com/meomew-auto/PW_TS.git
+
+git -u origin main

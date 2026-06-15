@@ -33,5 +33,5 @@ console.log('Tab 1 dang cho ket qua xuat hien');
 // git add README.md
 // git commit -m "first commit"
 // git branch -M main
-// git remote add origin https://github.com/meomew-auto/PW_TS.git
+// git remote add origin https://github.com/rosenhung1208/PS_TS
 // git push -u origin main
