@@ -1,0 +1,22 @@
+cd .. về thư mục cha
+// cd 09 rồi ấn tab thì về tới tên thư mực 09-ts-basic
+// npx tsx 02 rồi ấn tab thì về 02-type-ts.ts
+// npx tsc tên file để tạo ra file js từ file ts
+
+/test chạy test case
+npx playwright 
+
+/ Pause màn hình lại, dừng lại để debug
+await page.pause()
+
+/ Mở report 
+npx playwright show-report
+
+/thoát câu lênh ở terminal
+ấn crt + C để thoát
+
+/Tạo local repository 
+git init 
+/sau khi tạo xong thì push tất cả thông tin lên 
+git add.
+
